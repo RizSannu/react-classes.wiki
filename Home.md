@@ -1,7 +1,11 @@
 * HTML
+* css
+* github
+* bitbucket
 * Boost-Strap
 * Flexbox-froggy
 * JS Functions,EventListeners,Web Storage
 * Firebase-Hosting
 * dot.tk DNS
-* Reatc Functions
+* React(arrow function) Functions
+* android(app)
