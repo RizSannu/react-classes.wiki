@@ -10,3 +10,5 @@
 * React(arrow function) Functions
 * android(app)
 * Digital markiting
+* React(statefull,stateless)
+*
